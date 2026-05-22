@@ -1,1 +1,1 @@
-# vlm-research
+# vlm-study
